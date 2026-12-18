@@ -10,7 +10,7 @@
       "versionDate": "2026-12-18",
       "versionDescription": "設定画面タブ化ほか",
       "downloadURL": "https://github.com/tao-supporter/ytm-ios/releases/download/v0.0.22/ytm-ios-0.0.22.ipa",
-      "localizedDescription": "ytm-rs を SwiftUI で再実装した YouTube Music クライアント",
+      "localizedDescription": "YouTube Music クライアント",
       "iconURL": "https://raw.githubusercontent.com/tao-supporter/ytm-ios/main/Icon.png",
       "size": 1058282,
       "versions": [
