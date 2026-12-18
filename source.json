@@ -6,14 +6,20 @@
       "name": "ytm-ios",
       "bundleIdentifier": "com.penny0101.ytmios",
       "developerName": "Penny0101",
-      "version": "0.0.33",
-      "versionDate": "2026-12-18T13:07:33Z",
+      "version": "0.0.34",
+      "versionDate": "2026-12-18T13:11:10Z",
       "versionDescription": "",
-      "downloadURL": "https://github.com/Penny0101/ytm-ios/releases/download/v0.0.33/ytm-ios-0.0.33.ipa",
+      "downloadURL": "https://github.com/Penny0101/ytm-ios/releases/download/v0.0.34/ytm-ios-0.0.34.ipa",
       "localizedDescription": "YouTube Music クライアント",
       "iconURL": "https://raw.githubusercontent.com/Penny0101/ytm-ios/main/Icon.png",
-      "size": 1207973,
+      "size": 1207978,
       "versions": [
+        {
+          "version": "0.0.34",
+          "date": "2026-12-18T13:11:10Z",
+          "downloadURL": "https://github.com/Penny0101/ytm-ios/releases/download/v0.0.34/ytm-ios-0.0.34.ipa",
+          "size": 1207978
+        },
         {
           "version": "0.0.33",
           "date": "2026-12-18T13:07:33Z",
