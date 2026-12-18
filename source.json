@@ -19,61 +19,6 @@
           "date": "2026-12-18T13:12:11Z",
           "downloadURL": "https://github.com/Penny0101/ytm-ios/releases/download/v0.0.34/ytm-ios-0.0.34.ipa",
           "size": 1207978
-        },
-        {
-          "version": "0.0.33",
-          "date": "2026-12-18T13:07:33Z",
-          "downloadURL": "https://github.com/Penny0101/ytm-ios/releases/download/v0.0.33/ytm-ios-0.0.33.ipa",
-          "size": 1207973
-        },
-        {
-          "version": "0.0.32",
-          "date": "2026-12-18T12:50:10Z",
-          "downloadURL": "https://github.com/Penny0101/ytm-ios/releases/download/v0.0.32/ytm-ios-0.0.32.ipa",
-          "size": 1164880
-        },
-        {
-          "version": "0.0.31",
-          "date": "2026-12-18T12:36:46Z",
-          "downloadURL": "https://github.com/Penny0101/ytm-ios/releases/download/v0.0.31/ytm-ios-0.0.31.ipa",
-          "size": 1158980
-        },
-        {
-          "version": "0.0.30",
-          "date": "2026-12-18T06:47:04Z",
-          "downloadURL": "https://github.com/Penny0101/ytm-ios/releases/download/v0.0.30/ytm-ios-0.0.30.ipa",
-          "size": 1137315
-        },
-        {
-          "version": "0.0.29",
-          "date": "2026-12-18T05:58:17Z",
-          "downloadURL": "https://github.com/Penny0101/ytm-ios/releases/download/v0.0.29/ytm-ios-0.0.29.ipa",
-          "size": 1131742
-        },
-        {
-          "version": "0.0.28",
-          "date": "2026-12-18T05:44:11Z",
-          "downloadURL": "https://github.com/Penny0101/ytm-ios/releases/download/v0.0.28/ytm-ios-0.0.28.ipa",
-          "size": 1122445
-        },
-        {
-          "version": "0.0.27",
-          "date": "2026-12-18T05:30:06Z",
-          "downloadURL": "https://github.com/Penny0101/ytm-ios/releases/download/v0.0.27/ytm-ios-0.0.27.ipa",
-          "size": 1091637
-        },
-        {
-          "version": "0.0.26",
-          "date": "2026-12-18T05:06:32Z",
-          "downloadURL": "https://github.com/Penny0101/ytm-ios/releases/download/v0.0.26/ytm-ios-0.0.26.ipa",
-          "size": 1091647
-        },
-        {
-          "version": "0.0.25",
-          "date": "2026-12-18",
-          "downloadURL": "https://github.com/Penny0101/ytm-ios/releases/download/v0.0.25/ytm-ios-0.0.25.ipa",
-          "size": 1084121,
-          "minOSVersion": "17.0"
         }
       ]
     }
