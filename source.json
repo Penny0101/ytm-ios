@@ -1,24 +1,24 @@
 {
   "name": "ytm-ios",
-  "identifier": "io.github.grapedjuice.ytmios.source",
+  "identifier": "io.github.penny0101.ytmios.source",
   "apps": [
     {
       "name": "ytm-ios",
-      "bundleIdentifier": "io.github.grapedjuice.ytmios",
-      "developerName": "tao-supporter",
-      "version": "0.0.22",
+      "bundleIdentifier": "io.github.penny0101.ytmios",
+      "developerName": "Penny0101",
+      "version": "0.0.23",
       "versionDate": "2026-12-18",
-      "versionDescription": "設定画面タブ化ほか",
-      "downloadURL": "https://github.com/tao-supporter/ytm-ios/releases/download/v0.0.22/ytm-ios-0.0.22.ipa",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Penny0101/ytm-ios/releases/download/v0.0.23/ytm-ios-0.0.23.ipa",
       "localizedDescription": "YouTube Music クライアント",
-      "iconURL": "https://raw.githubusercontent.com/tao-supporter/ytm-ios/main/Icon.png",
-      "size": 1058282,
+      "iconURL": "https://raw.githubusercontent.com/Penny0101/ytm-ios/main/Icon.png",
+      "size": 1058281,
       "versions": [
         {
-          "version": "0.0.22",
+          "version": "0.0.23",
           "date": "2026-12-18",
-          "downloadURL": "https://github.com/tao-supporter/ytm-ios/releases/download/v0.0.22/ytm-ios-0.0.22.ipa",
-          "size": 1058282,
+          "downloadURL": "https://github.com/Penny0101/ytm-ios/releases/download/v0.0.23/ytm-ios-0.0.23.ipa",
+          "size": 1058281,
           "minOSVersion": "17.0"
         }
       ]
